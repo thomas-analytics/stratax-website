@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "stratax-websitenew",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "stratax-enquiries",
+      "database_id": "LINK_EXISTING_DATABASE_WITH_NPM_RUN_LINK_DB",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "FORM_LIMITER",
+      "namespace_id": "2026121101",
+      "simple": { "limit": 5, "period": 60 }
+    }
+  ],
+  "vars": {
+    "SITE_HOSTNAMES": "stratax.tech,www.stratax.tech",
+    "CONTACT_TO": "hello@stratax.tech",
+    "EMAIL_FROM": "Stratax Website <website@stratax.tech>",
+    "TURNSTILE_SITE_KEY": ""
+  }
+}

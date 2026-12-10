@@ -1,0 +1,19 @@
+{
+  "name": "stratax-websitenew",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stratax corporate website with an interactive management-reporting demonstration and Cloudflare Workers enquiry backend.",
+  "scripts": {
+    "check": "node --check src/worker.js && node --check src/validation.js && node --check public/app.js && node --check scripts/link-d1.mjs",
+    "test": "node --test",
+    "link-db": "node scripts/link-d1.mjs",
+    "dev": "wrangler dev",
+    "db:local": "wrangler d1 migrations apply stratax-enquiries --local",
+    "db:remote": "wrangler d1 migrations apply stratax-enquiries --remote",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.55.0"
+  }
+}

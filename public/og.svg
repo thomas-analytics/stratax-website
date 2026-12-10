@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f5f3ed"/>
+  <path d="M740 0v630M900 0v630M1060 0v630" stroke="#e1ddd2" stroke-width="1"/>
+  <path d="M0 160h1200M0 320h1200M0 480h1200" stroke="#e1ddd2" stroke-width="1"/>
+  <circle cx="1020" cy="288" r="220" fill="#e1e9df" opacity=".75"/>
+  <circle cx="1020" cy="288" r="155" fill="none" stroke="#b7c8b8" stroke-width="1"/>
+  <circle cx="1020" cy="288" r="92" fill="none" stroke="#91a997" stroke-width="1"/>
+  <text x="86" y="92" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="7" fill="#23221f">STRATAX</text>
+  <text x="86" y="250" font-family="Georgia,serif" font-size="76" font-weight="400" fill="#23221f">Know what's happening</text>
+  <text x="86" y="340" font-family="Georgia,serif" font-size="76" font-style="italic" fill="#3f5e5a">across your business.</text>
+  <text x="88" y="430" font-family="Inter,Arial,sans-serif" font-size="20" fill="#69665f">Business Intelligence &amp; Operational Systems</text>
+  <text x="88" y="560" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600" letter-spacing="4" fill="#3f5e5a">LAHORE · PAKISTAN</text>
+</svg>
